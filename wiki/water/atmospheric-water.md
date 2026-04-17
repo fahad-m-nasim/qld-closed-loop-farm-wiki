@@ -1,8 +1,8 @@
 ---
 title: "Atmospheric Water Harvesting"
 tags: [water, atmospheric, diy, dew-collector, fog-net, nabataean]
-sources: ["[[../../raw/Desert Fog Nets Catch 10,000 Liters Of Water Daily]]", "[[../../raw/How I Extract 150,000 Liters of Pure Water from Bone-Dry Air (Using Just Rocks)]]", "[[../../raw/How I Turn Dry Air Into 150,000 Liters of Water Using Only Rocks]]", "[[../../raw/Infinite Water for $12 — The Forgotten Engineering Trick]]", "[[../../raw/This $12 Setup Pulls Drinking Water Out of Thin Air]]"]
-last_updated: 2026-04-18
+sources: ["[[../../raw/Desert Fog Nets Catch 10,000 Liters Of Water Daily]]", "[[../../raw/How I Extract 150,000 Liters of Pure Water from Bone-Dry Air (Using Just Rocks)]]", "[[../../raw/How I Turn Dry Air Into 150,000 Liters of Water Using Only Rocks]]", "[[../../raw/Infinite Water for $12 — The Forgotten Engineering Trick]]", "[[../../raw/This $12 Setup Pulls Drinking Water Out of Thin Air]]", "[[../../raw/The Amish Have Never Bought Water. The $12 System They've Used for 200 Years]]"]
+last_updated: 2026-04-19
 ---
 
 # Atmospheric Water Harvesting
@@ -42,13 +42,40 @@ Techniques for extracting water directly from the atmosphere — fog nets, rock 
 - **Annual output** per frame: 180–730 L depending on climate (QLD wet season = upper range)
 - **QLD applicability: MODERATE-HIGH** — sub-tropical QLD humidity frequently exceeds 50% overnight; coastal areas best, inland dry season <50% RH
 
-### 4. Summary: Output Comparison by Technique
+### 4. Wool Fleece Atmospheric Collection ($0 — Free from Sheep Operations)
+
+Documented by Francis Bacon (early 1600s) from North Atlantic sailors; preserved in Amish communities for 200+ years.
+
+- **Material**: large raw wool fleece (coarse fleeces have no market value — often **free** from local sheep farms)
+- **Why it works**: wool is highly hygroscopic; fibers absorb up to **30% of their own weight** in water vapour before feeling damp; natural lanolin coating provides mild filtration
+- **Setup**: hang fleece at chest height from a fence post, branch, or rope; full air exposure on all sides; face into the prevailing evening breeze
+- **Collection**: leave overnight; ring firmly top-to-bottom into a clean bucket in the morning
+- **Output**: 0.5–1 L per large fleece on a moderate-humidity night; higher near a water body or in coastal areas
+- **Filtering**: run through DIY activated charcoal bottle filter (see below); suitable for drinking after filtering
+- **Cost**: $0 if sheep are on property or nearby; coarse fleeces are routinely discarded
+- **QLD applicability: MODERATE-HIGH** — works wherever the mesh dew collector works; particularly valuable if sheep are part of the farm system (closed-loop: sheep → wool → water → sheep)
+
+**Synergy with closed-loop farm:** Farm pond surface cools overnight, raising local humidity → enhances dew yield on both mesh collectors and wool fleeces placed nearby.
+
+### 5. DIY Activated Charcoal Bottle Filter (for Atmospheric Water)
+
+Minimum-cost filter to bring collected atmospheric water to drinking standard:
+
+1. Cut bottom off a plastic bottle; flip upside down (mouth at bottom, now acts as a drip spout)
+2. Layer inside from the mouth end upward: **cotton → activated charcoal** (aquarium store, ~$3) **→ fine sand → cotton**
+3. Pour collected water in from the top; let drip through into a clean jar
+4. Optional: 1 drop plain unscented bleach per litre, wait 30 min
+
+No manufactured parts, no replacement cartridges. Suitable for both mesh-collected and fleece-collected water.
+
+### 6. Summary: Output Comparison by Technique
 
 | Technique | Cost | L/day per unit | QLD relevance |
 |-----------|------|----------------|---------------|
 | Fog nets | Community scale | ~200 L/net | Low (coastal only) |
 | Rock dew trap | $0 | 2–10 L/pile | Moderate (wet season) |
 | Shade cloth mesh | $8–15/frame | 0.5–2 L/frame | Moderate-high (sub-tropics) |
+| **Wool fleece** | **$0** | **0.5–1 L/fleece** | **Moderate-high (sub-tropics)** |
 
 ## Feasibility for Queensland
 
@@ -82,3 +109,4 @@ Techniques for extracting water directly from the atmosphere — fog nets, rock 
 - [[sources/nabataean-rock-dew-trap-150k]]
 - [[sources/shade-cloth-mesh-dew-collector]]
 - [[sources/passive-water-trap-12]] (primary Nabataean rock trap source, ingested session 3)
+- [[sources/amish-wool-fleece-water]]

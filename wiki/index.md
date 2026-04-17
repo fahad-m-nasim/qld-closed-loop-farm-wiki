@@ -7,7 +7,7 @@ last_updated: 2026-04-19
 # Wiki Index — Closed Loop Small Farm
 
 This catalog lists every page in the wiki. Updated on every ingest.
-See [[../CLAUDE.md]] for schema and workflows. | Sources ingested: **46 / 46** ✅ COMPLETE
+See [[../CLAUDE.md]] for schema and workflows. | Sources ingested: **47 / 47** ✅ COMPLETE
 
 ---
 
@@ -67,6 +67,7 @@ See [[../CLAUDE.md]] for schema and workflows. | Sources ingested: **46 / 46** �
 | [[sources/i-found-10-cheap-qld-properties]] | Collinsville tops 3 entries in QLD top-10; confirms best services/price; Daart CSG risk; #1 at $95K | 2026-04-19 |
 | [[sources/vertical-farms-failure]] | $2B invested → mass bankruptcies 2023; labor=50% costs; $5.26/lb vs $0.88/lb outdoor → outdoor wins | 2026-04-19 |
 | [[sources/us-vs-europe-farms]] | Almería Spain: 150 sq miles → 50% EU vegetables; IPM + cooperatives + small farms (1–3ha) model | 2026-04-19 |
+| [[sources/amish-wool-fleece-water]] | **New technique**: wool fleece atmospheric collection (Francis Bacon, 1600s); 0.5–1L/fleece/night, $0 cost; DIY charcoal bottle filter | 2026-04-19 |
 
 ---
 
@@ -131,4 +132,4 @@ See [[../CLAUDE.md]] for schema and workflows. | Sources ingested: **46 / 46** �
 
 ---
 
-*Total pages: 22 | Sources ingested: 46 / 46 ✅ | Session 6 complete: 2026-04-19*
+*Total pages: 22 | Sources ingested: 47 / 47 ✅ | Last updated: 2026-04-19*

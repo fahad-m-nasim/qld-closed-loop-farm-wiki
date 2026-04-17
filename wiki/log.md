@@ -223,6 +223,15 @@ grep "^## \[" wiki/log.md | tail -10
 
 ---
 
+## [2026-04-19] ingest | The Amish Have Never Bought Water — The $12 System They've Used for 200 Years
+
+- Summary page: [[sources/amish-wool-fleece-water]]
+- Pages updated: [[water/atmospheric-water]] (added wool fleece section + bottle filter section; updated sources table and output comparison)
+- Key new insight: **Wool fleece atmospheric water collection** — raw wool absorbs up to 30% of its own weight in water vapour; hang fleece overnight facing evening breeze, ring out in morning → 0.5–1 L per fleece at zero cost. Technique documented by Francis Bacon (early 1600s) from North Atlantic sailors. Coarse wool fleeces are often FREE from local sheep operations (no market value). Natural lanolin provides mild filtration. Also adds: DIY activated charcoal bottle filter (plastic bottle + cotton + aquarium charcoal + sand) for treating collected water to drinking standard.
+- Note: Mesh dew collector detail in this source overlaps with [[sources/shade-cloth-mesh-dew-collector]]; unique value is the wool fleece method and the bottle filter recipe.
+
+---
+
 ## [2026-04-19] ingest | 10 Most Affordable Places to Buy Land in Australia in 2026 (Mr Austral)
 
 - Summary page: [[sources/10-affordable-land-australia-mr-austral]]

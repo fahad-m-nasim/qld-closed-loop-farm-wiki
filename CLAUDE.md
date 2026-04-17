@@ -166,7 +166,7 @@ grep "^## \[" wiki/log.md | tail -10
 
 ## Ingestion Tracker
 
-Status: **46 / 46 ingested** ✅ COMPLETE as of 2026-04-19.
+Status: **47 / 47 ingested** ✅ COMPLETE as of 2026-04-19.
 
 To continue ingestion in a new session: read this file, check the tracker below, and process the next unchecked source following the Ingest workflow above.
 
@@ -199,6 +199,7 @@ To continue ingestion in a new session: read this file, check the tracker below,
 - [x] `This $12 Setup Pulls Drinking Water Out of Thin Air.md` (2026-04-18, duplicate cluster)
 - [x] `This FREE Amish Water Trick Replaces Tanks Forever. Why Hide It?.md` (2026-04-18)
 - [x] `Turn $12 Into a Self-Sustaining Garden The Lost Art of Capillary Watering.md` (2026-04-18)
+- [x] `The Amish Have Never Bought Water. The $12 System They've Used for 200 Years.md` (2026-04-19)
 
 ### Priority 4 — Animals
 - [x] `How We Raise and Store a Year's Supply of Chicken for a Family of 6 (start to finish).md` (2026-04-19)
