@@ -1,0 +1,10 @@
+# Obsidian app data (cache, plugins, workspace state)
+.obsidian/
+
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# Editor temp files
+*.swp
+*.tmp
